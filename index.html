@@ -2,24 +2,433 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Techie's Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Md Afroz | Lead full-stack developer</title>
+    <meta name="description" content="Lead full-stack developer in Bangalore. Booking, payment and operations platforms built with Python, Django, PostgreSQL, React and Node.js.">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="canonical" href="https://afroz102.github.io/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://afroz102.github.io/">
+    <meta property="og:title" content="Md Afroz | Lead full-stack developer">
+    <meta property="og:description" content="Booking, payment and operations platforms built with Python, Django, PostgreSQL, React and Node.js.">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&display=swap">
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
-    <header>
-        <h1>Hey, I'm Techie! 🚀</h1>
-        <p>Full-Stack Developer | Node.js | React | Next.js</p>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="wrap">
+            <a class="name" href="#top">Md Afroz</a>
+            <nav aria-label="Main">
+                <a href="#projects">Work</a>
+                <a href="#github-projects">GitHub</a>
+                <a href="#experience">Experience</a>
+                <a href="#stack">Skills</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
     </header>
-    <section id="projects">
-        <h2>My Projects</h2>
-        <ul>
-            <li><a href="https://github.com/yourusername/vibemates-backend">VibeMates</a> - Social networking backend</li>
-            <li><a href="https://github.com/yourusername/delyfresh-vetcare">DelyFresh VetCare</a> - Pet healthcare platform</li>
-        </ul>
-    </section>
-    <footer>
-        <p>📧 techie@example.com | 💼 <a href="https://linkedin.com/in/yourusername">LinkedIn</a></p>
+
+    <main id="main" class="wrap">
+        <section class="intro" id="top">
+            <h1>I engineer booking, payment and operations platforms, from data model to deployment.</h1>
+            <div>
+                <p>I'm Afroz, a lead full-stack developer in Bangalore with more than five years of experience, mainly in Python, Django and PostgreSQL, with React, Next.js and Node.js. I specialize in transactional systems, third-party integrations and performance, and work directly with founders and clients to turn requirements into working software.</p>
+                <p class="inline-links"><a href="mailto:afrozjmi102@gmail.com">Email</a> <a href="https://github.com/afroz102">GitHub</a> <a href="https://www.linkedin.com/in/mohd-afroz-11a612126/">LinkedIn</a></p>
+            </div>
+        </section>
+
+        <section id="projects" aria-label="Selected work">
+            <article class="case" id="property-management-platform">
+                <header class="case-head">
+                    <div>
+                        <h2>DeluxeHomes property management platform</h2>
+                        <p class="meta">Client in Dubai, via Idea Rise Technologies. May 2026 – present</p>
+                        <dl class="stats"><div><dt>database models</dt><dd>237</dd></div><div><dt>URL routes</dt><dd>660</dd></div><div><dt>scheduled jobs</dt><dd>48</dd></div><div><dt>Python tests</dt><dd>6,600+</dd></div><div><dt>integrations</dt><dd>10+</dd></div></dl>
+                        <p class="tech">Python, Django 5, PostgreSQL, Redis, Celery, Django Channels, JavaScript, DigitalOcean</p>
+                    </div>
+                    <div>
+                        <p>The core operations platform for DeluxeHomes, a holiday-home operator in Dubai, from owner onboarding and quoting through reservations, card payments and guest check-in to messaging and field operations.</p>
+                        <p>I lead architecture, development, testing and deployment, report directly to the founder, and join client meetings on requirements and technical decisions.</p>
+                    </div>
+                </header>
+
+                <div class="system">
+                    <svg class="wires" aria-hidden="true"></svg>
+                    <div class="services"><h3>External services</h3><ul><li data-service="Rentals United">Rentals United</li><li data-service="CCAvenue">CCAvenue</li><li data-service="WhatsApp">WhatsApp</li><li data-service="Gmail">Gmail</li><li data-service="PandaDoc">PandaDoc</li><li data-service="KYCAID">KYCAID</li><li data-service="Breezeway">Breezeway</li><li data-service="ClickUp">ClickUp</li></ul></div>
+                    <div class="modules" role="group" aria-label="Engineering areas"><h3>Engineering areas</h3>
+                        <button type="button" aria-controls="part-0" aria-pressed="true" data-services="Rentals United">Channel synchronization</button>
+                        <button type="button" aria-controls="part-1" aria-pressed="false" data-services="CCAvenue">Payments and ledger</button>
+                        <button type="button" aria-controls="part-2" aria-pressed="false" data-services="WhatsApp|Gmail">Guest messaging</button>
+                        <button type="button" aria-controls="part-3" aria-pressed="false" data-services="PandaDoc|KYCAID|Breezeway|ClickUp">Onboarding and check-in</button>
+                        <button type="button" aria-controls="part-4" aria-pressed="false" data-services="">Booking concurrency</button>
+                        <button type="button" aria-controls="part-5" aria-pressed="false" data-services="">Performance at scale</button>
+                        <button type="button" aria-controls="part-6" aria-pressed="false" data-services="">Access control</button>
+                        <button type="button" aria-controls="part-7" aria-pressed="false" data-services="">Partner APIs and webhooks</button>
+                        <button type="button" aria-controls="part-8" aria-pressed="false" data-services="">Front-end architecture</button>
+                        <button type="button" aria-controls="part-9" aria-pressed="false" data-services="">Testing and delivery</button>
+                    </div>
+                    <div class="parts">
+                        <details id="part-0" class="part on" open>
+                            <summary>Channel synchronization</summary>
+                            <p>Two-way sync of rates, availability and reservations with the Rentals United channel manager.</p>
+                            <ul class="points">
+                                <li>Changed date ranges are marked in the same transaction as the edit, then pushed by a background worker. Revision counters catch edits made while a push is in flight.</li>
+                                <li>Reservations arrive by webhook and 15-minute polling into one persistent queue, where they are deduplicated and applied in order.</li>
+                                <li>A daily refresh of the two-year calendar acts as a backstop, and overlapping channel bookings are flagged to staff rather than dropped.</li>
+                            </ul>
+                        </details>
+                        <details id="part-1" class="part">
+                            <summary>Payments and ledger</summary>
+                            <p>Card checkout backed by an append-only financial ledger.</p>
+                            <ul class="points">
+                                <li>Encrypted CCAvenue callbacks are matched on order, amount, currency and merchant before a receipt is recorded.</li>
+                                <li>A unique provider reference makes receipts idempotent, so a repeated callback cannot create a second one.</li>
+                                <li>Rent, tax, discounts and refunds are allocated per night, with rounding that always reconciles to the total.</li>
+                                <li>Payment is decoupled from booking: if the dates have gone, the money stays on record and the case goes to staff.</li>
+                            </ul>
+                        </details>
+                        <details id="part-2" class="part">
+                            <summary>Guest messaging</summary>
+                            <p>One inbox for WhatsApp, email and booking-channel conversations.</p>
+                            <ul class="points">
+                                <li>Integrates the WhatsApp Business API and Gmail with Google Pub/Sub, including attachments and scheduled replies.</li>
+                                <li>Sends with an unknown outcome, such as a provider timeout, are verified with the provider before any retry.</li>
+                                <li>Django Channels pushes live updates over WebSockets, while PostgreSQL remains the source of truth for messages and read state.</li>
+                            </ul>
+                        </details>
+                        <details id="part-3" class="part">
+                            <summary>Onboarding and check-in</summary>
+                            <p>Document, identity and field-operations workflows for owners and guests.</p>
+                            <ul class="points">
+                                <li>PandaDoc agreements and KYCAID identity checks, with background jobs that recover missed updates.</li>
+                                <li>Online guest check-in with queued passport and ID reading. Extracted readings are deleted after 24 hours.</li>
+                                <li>Breezeway and ClickUp integrations keep field and onboarding tasks in step with the platform.</li>
+                            </ul>
+                        </details>
+                        <details id="part-4" class="part">
+                            <summary>Booking concurrency</summary>
+                            <p>Concurrency control for bookings changed by several people and systems at once.</p>
+                            <ul class="points">
+                                <li>PostgreSQL advisory locks and row locks coordinate competing writes, and availability is checked again before a booking is saved.</li>
+                                <li>Version checks reject stale form submissions, and idempotent actions return the original result when repeated.</li>
+                                <li>Quotes support multiple options, date holds and online acceptance, and share one availability model with owner blocks and multi-home bookings.</li>
+                            </ul>
+                        </details>
+                        <details id="part-5" class="part">
+                            <summary>Performance at scale</summary>
+                            <p>Query and rendering work, benchmarked on 10,000 homes, 130,000 bookings and 5.5 million price rows.</p>
+                            <ul class="points">
+                                <li>Reduced the staff work queue from 27 seconds to 0.3 seconds by precomputing each stay's steps on write and reading only stays with work due.</li>
+                                <li>Built a virtualized multi-home calendar with bulk edits and blocking rules. It loads 60 homes over 30 nights in about 54 ms.</li>
+                                <li>Added Redis caching with a rebuild lock to prevent cache stampedes, and a covering index for price lookups.</li>
+                            </ul>
+                        </details>
+                        <details id="part-6" class="part">
+                            <summary>Access control</summary>
+                            <p>Isolated staff, owner and guest access, with permissions that deny by default.</p>
+                            <ul class="points">
+                                <li>Staff permissions are set per module, and an automated test fails if a new staff route ships without an access rule.</li>
+                                <li>Staff and user portals keep separate sessions, and owner and guest queries are scoped to their own records.</li>
+                                <li>One-time login codes are stored as keyed hashes, with short expiry and limits on attempts and sends.</li>
+                            </ul>
+                        </details>
+                        <details id="part-7" class="part">
+                            <summary>Partner APIs and webhooks</summary>
+                            <p>Public interfaces for partner systems and direct website booking.</p>
+                            <ul class="points">
+                                <li>Scoped API keys are stored only as hashes, with expiry, per-key rate limits, request logs and idempotency keys.</li>
+                                <li>A transactional outbox writes each event with the business change that caused it, then delivers it as a signed webhook.</li>
+                                <li>Failed deliveries retry with backoff, up to 8 times over about 28 hours.</li>
+                            </ul>
+                        </details>
+                        <details id="part-8" class="part">
+                            <summary>Front-end architecture</summary>
+                            <p>Server-rendered interfaces with focused JavaScript and no build step.</p>
+                            <ul class="points">
+                                <li>Staff, owner and guest interfaces built with Django templates, plain JavaScript and a shared component library.</li>
+                                <li>The calendar tolerates unstable networks by cancelling outdated requests and retrying failures with backoff.</li>
+                                <li>Browser logic is covered by 679 JavaScript tests.</li>
+                            </ul>
+                        </details>
+                        <details id="part-9" class="part">
+                            <summary>Testing and delivery</summary>
+                            <p>Quality checks at every level, from database constraints to deployment.</p>
+                            <ul class="points">
+                                <li>More than 6,600 Python tests run on PostgreSQL, including tests of real locks and simultaneous requests.</li>
+                                <li>Business rules are enforced in the database with 389 check and unique constraints, plus exclusion constraints on overlapping contracts and permits.</li>
+                                <li>GitHub Actions validates migrations, settings and a focused test set. Deployed on DigitalOcean with Nginx, Gunicorn and systemd.</li>
+                            </ul>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="race" id="race">
+                    <div><h3>Work queue response time</h3><p class="meta">Test dataset: 10,000 homes, 130,000 bookings. Queries per page fell from thousands to 26.</p></div>
+                    <div class="lanes">
+                        <div class="lane"><span>Before</span><div class="track"><i class="before"></i></div><output>27.0 s</output></div>
+                        <div class="lane"><span>After</span><div class="track"><i class="after"></i></div><output>0.3 s</output></div>
+                    </div>
+                    <button class="button" type="button" hidden>Replay in real time</button>
+                </div>
+            </article>
+
+            <article class="case" id="lingoboard">
+                <header class="case-head">
+                    <div>
+                        <h2>LingoBoard</h2>
+                        <p class="meta">Personal project, currently a test build</p>
+                        <p class="tech">Kotlin, Android, Cloudflare Workers, Gemini API</p>
+                        <p class="case-link"><a href="https://github.com/afroz102/LingoFlow">View source on GitHub</a></p>
+                    </div>
+                    <div>
+                        <p>An Android input method with built-in translation across 45 languages, including all 22 scheduled Indian languages in native script and in romanized forms such as Hinglish.</p>
+                        <p>Translation requests are proxied to Gemini through a Cloudflare Worker, so the API key never ships in the app. Typing and word suggestions are processed on the device.</p>
+                    </div>
+                </header>
+                <div class="screens" tabindex="0" role="group" aria-label="LingoBoard screens">
+                    <figure><img src="images/keyboard-writing.png" width="1023" height="984" alt="LingoBoard with the Hinglish draft 'main kal nahi aa sakta' ready to translate to English"><figcaption>Compose in your own language and translate in place. Nothing is sent until you choose to.</figcaption></figure>
+                    <figure><img src="images/keyboard-reading.png" width="1023" height="1136" alt="LingoBoard showing an English translation of a received message above the keys"><figcaption>Copy an incoming message and read its translation above the keys.</figcaption></figure>
+                    <figure><img src="images/keyboard-suggestions.png" width="1080" height="838" alt="LingoBoard showing word suggestions above the keys"><figcaption>Offline word suggestions for English and Hinglish.</figcaption></figure>
+                </div>
+            </article>
+
+            <h2 class="list-title">Client and product work</h2>
+            <ul class="rows">
+                <li id="pipelinesignals" class="row has-links client">
+                    <details open>
+                        <summary class="row-head">
+                        <div><h3>Pipeline Signals CRM</h3><p class="meta">Client in Toronto, Canada<br>via Idea Rise Technologies</p></div>
+                        <p>An internal CRM built for the Pipeline Signals team to manage sales signals and client pipelines. It records job changes at target accounts, turns them into signals and delivers them to client systems. I led it from database design to front end.</p>
+                        <p class="tech">Python, Django, MySQL, Elasticsearch, Handsontable, ECharts, Mailgun, Zapier</p>
+                        </summary>
+                        <div class="row-body">
+                            <ol class="flow" aria-label="Signal pipeline"><li>LinkedIn profile captured</li><li>Matched to a client account</li><li>Email address enriched</li><li>Signal recorded</li><li>Client system notified</li></ol>
+                            <ul class="points">
+                                <li>Elasticsearch over a catalog of about 1.2 million companies, with combined industry, country and size filters, CSV export and suggested account matches.</li>
+                                <li>Signal delivery to client systems through Zapier webhooks and the Integration.app API, individually or in bulk.</li>
+                                <li>Email enrichment across Voila Norbert, GetProspect and Apollo, falling back to the next provider when one finds no match.</li>
+                                <li>A rule-based email engine on Mailgun, with templates, event, date and newsletter rules, and a send log.</li>
+                                <li>A seller-training portal with course assignment, progress reporting and generated PDF certificates.</li>
+                                <li>Spreadsheet-style bulk entry with Handsontable, including duplicate checks, and drag-and-drop ordering with SortableJS.</li>
+                                <li>An ingestion endpoint for LinkedIn profiles sent by a Chrome extension, so staff can match people to client accounts.</li>
+                                <li>ECharts reporting with Excel and CSV exports. Deployed on DigitalOcean with Nginx and Gunicorn.</li>
+                            </ul>
+                        </div>
+                    </details>
+                    <div class="links"><a href="https://www.linkedin.com/company/pipelinesignalsofficial/" aria-label="Pipeline Signals on LinkedIn">Client on LinkedIn</a></div>
+                </li>
+                <li id="delyfresh-vetcare" class="row">
+                    <details>
+                        <summary class="row-head">
+                        <div><h3>DelyFresh VetCare</h3><p class="meta">Contract, from Nov 2024</p></div>
+                        <p>An agricultural marketplace with remote veterinary care, combining produce trading, AI-assisted livestock diagnostics and video consultations in one mobile app.</p>
+                        <p class="tech">React Native, TypeScript, Node.js, MongoDB, Firebase, WebRTC, Socket.io</p>
+                        </summary>
+                        <div class="row-body">
+                            <ul class="points">
+                                <li>Built the React Native and TypeScript app and its Node.js and MongoDB backend, with Firebase phone authentication.</li>
+                                <li>Implemented video consultations with WebRTC, using Socket.io for real-time communication.</li>
+                                <li>Integrated a third-party service that detects livestock disease from user submissions.</li>
+                                <li>Delivered marketplace checkout with online payments.</li>
+                            </ul>
+                        </div>
+                    </details>
+                </li>
+                <li id="vibemates" class="row">
+                    <details>
+                        <summary class="row-head">
+                        <div><h3>VibeMates</h3><p class="meta">Contract, Dec 2024 – Feb 2025</p></div>
+                        <p>A mobile-first flatmate and rental platform that ranks matches by lifestyle and preference.</p>
+                        <p class="tech">Next.js, React, TypeScript, Node.js, Express, MongoDB, Firebase</p>
+                        </summary>
+                        <div class="row-body">
+                            <ul class="points">
+                                <li>Built the responsive web app with Next.js, React, TypeScript and shadcn/ui.</li>
+                                <li>Developed the Node.js, Express and MongoDB backend, with Firebase OTP authentication and session management.</li>
+                                <li>Designed a fuzzy-matching algorithm that ranks flatmates by preferences, lifestyle, likes and dislikes.</li>
+                            </ul>
+                        </div>
+                    </details>
+                </li>
+                <li id="rockhr" class="row">
+                    <details>
+                        <summary class="row-head">
+                        <div><h3>RockHR</h3><p class="meta">Idea Rise Technologies, Feb – May 2021</p></div>
+                        <p>A B2B recruitment CRM that brings clients, jobs and candidate records into one hiring workflow.</p>
+                        <p class="tech">Python, Django 3, MySQL, WebRTC</p>
+                        </summary>
+                        <div class="row-body">
+                            <ul class="points">
+                                <li>Automated resume parsing with Pyresparser and Pdfminer to support candidate evaluation.</li>
+                                <li>Built real-time interview screening with WebRTC.</li>
+                                <li>Added bulk resume ingestion, advanced filtering and PDF masking of candidate details.</li>
+                                <li>Secured access with JWT authentication and data masking.</li>
+                            </ul>
+                        </div>
+                    </details>
+                </li>
+                <li id="salesforlife" class="row">
+                    <div class="row-head">
+                        <div><h3>SalesForLife</h3><p class="meta">Client in Canada<br>via Idea Rise Technologies</p></div>
+                        <p>A sales CRM where I delivered features and performance work, reducing data processing time by 30%.</p>
+                        <p class="tech">Python, Django</p>
+                    </div>
+                </li>
+            </ul>
+            <p class="also">Also at Idea Rise Technologies: feature and performance work on JobHub, Teamooz and Rahmani 30.</p>
+        </section>
+
+        <section id="github-projects" aria-labelledby="github-projects-title">
+            <div class="section-head">
+                <h2 id="github-projects-title">GitHub projects</h2>
+                <div class="filters" role="group" aria-label="Filter projects by technology" hidden>
+                    <button type="button" data-filter="all" aria-pressed="true">All</button>
+                    <button type="button" data-filter="django" aria-pressed="false">Django</button>
+                    <button type="button" data-filter="react" aria-pressed="false">React</button>
+                    <button type="button" data-filter="node" aria-pressed="false">Node.js</button>
+                </div>
+            </div>
+            <p class="visually-hidden" id="filter-status" role="status"></p>
+            <ul class="rows repos">
+                <li data-tech="django" class="row has-links">
+                    <details>
+                        <summary class="row-head">
+                        <div><h3>Django store</h3></div>
+                        <p>An e-commerce application covering cart, checkout, Stripe payments, coupons and refund requests.</p>
+                        <p class="tech">Django, django-allauth, Stripe</p>
+                        </summary>
+                        <div class="row-body">
+                            <ul class="points">
+                                <li>Checkout with separate shipping and billing addresses, and saved defaults for each.</li>
+                                <li>Stripe payments with saved cards, and handling for declined cards and API errors.</li>
+                                <li>Discount pricing, coupon codes and quantity changes in the cart.</li>
+                                <li>Refund workflow with order status tracked from delivery to refund.</li>
+                            </ul>
+                        </div>
+                    </details>
+                    <div class="links"><a href="https://github.com/afroz102/django_e-com" aria-label="Django store source on GitHub">Source</a></div>
+                </li>
+                <li data-tech="django" class="row has-links">
+                    <details>
+                        <summary class="row-head">
+                        <div><h3>Customer management</h3></div>
+                        <p>An operations dashboard for customers, products and orders, with role-based access.</p>
+                        <p class="tech">Django, django-filter</p>
+                        </summary>
+                        <div class="row-body">
+                            <ul class="points">
+                                <li>Admin dashboard with recent orders, customers and order counts by status.</li>
+                                <li>Self-service customer area for order history, profile details and photo.</li>
+                                <li>Role-based authorization that restricts admin views to staff.</li>
+                                <li>Order filtering, account activation links and password reset.</li>
+                            </ul>
+                        </div>
+                    </details>
+                    <div class="links"><a href="https://github.com/afroz102/custommer_management" aria-label="Customer management source on GitHub">Source</a></div>
+                </li>
+                <li data-tech="react node" class="row has-links">
+                    <details>
+                        <summary class="row-head">
+                        <div><h3>Trello clone</h3></div>
+                        <p>A Kanban application with drag-and-drop boards, card search and user accounts.</p>
+                        <p class="tech">React, Redux, Express, MongoDB, JWT</p>
+                        </summary>
+                        <div class="row-body">
+                            <ul class="points">
+                                <li>Drag-and-drop ordering within and between lists, persisted to the database.</li>
+                                <li>Create, edit and delete operations for lists and cards across multiple boards.</li>
+                                <li>Express and MongoDB REST API with JWT authentication and hashed passwords.</li>
+                                <li>Redux state for boards, lists and cards, with search within each board.</li>
+                            </ul>
+                        </div>
+                    </details>
+                    <div class="links"><a href="https://github.com/afroz102/Trello-frontend" aria-label="Trello clone front end on GitHub">Front end</a> <a href="https://github.com/afroz102/Trello-backend" aria-label="Trello clone back end on GitHub">Back end</a></div>
+                </li>
+                <li data-tech="react node" class="row has-links">
+                    <details>
+                        <summary class="row-head">
+                        <div><h3>Shop app</h3></div>
+                        <p>A marketplace where authenticated users list products, check out with PayPal and review past orders.</p>
+                        <p class="tech">React, Redux, Express, MongoDB, Cloudinary</p>
+                        </summary>
+                        <div class="row-body">
+                            <ul class="points">
+                                <li>Product catalog with text search, and filters for price range and continent.</li>
+                                <li>Drag-and-drop image uploads stored on Cloudinary.</li>
+                                <li>PayPal checkout, with each payment recorded in the buyer's order history.</li>
+                                <li>Express and MongoDB API with JWT authentication.</li>
+                            </ul>
+                        </div>
+                    </details>
+                    <div class="links"><a href="https://github.com/afroz102/shop-app" aria-label="Shop app source on GitHub">Source</a></div>
+                </li>
+                <li data-tech="react" class="row has-links">
+                    <details>
+                        <summary class="row-head">
+                        <div><h3>mTube</h3></div>
+                        <p>A YouTube client for trending videos, search, comments and playlists, with Google sign-in.</p>
+                        <p class="tech">React, Redux, YouTube Data API</p>
+                        </summary>
+                        <div class="row-body">
+                            <ul class="points">
+                                <li>Trending feed for India, and video search.</li>
+                                <li>Video pages with embedded playback, view and like counts, and threaded comments.</li>
+                                <li>Google sign-in for viewing and creating playlists.</li>
+                                <li>Redux state for videos, playlists and the authenticated user.</li>
+                            </ul>
+                        </div>
+                    </details>
+                    <div class="links"><a href="https://github.com/afroz102/mTube" aria-label="mTube source on GitHub">Source</a></div>
+                </li>
+            </ul>
+        </section>
+
+        <section id="experience" aria-labelledby="experience-title">
+            <h2 id="experience-title">Experience</h2>
+            <div class="cal-scroll" tabindex="0" role="group" aria-label="Timeline of roles and projects">
+                <div class="cal">
+                    <div class="cal-row cal-years" aria-hidden="true"><span></span><div class="cal-track"><span style="--s:0">2021</span><span style="--s:12">2022</span><span style="--s:24">2023</span><span style="--s:36">2024</span><span style="--s:48">2025</span><span style="--s:60">2026</span></div></div>
+                    <div class="cal-row"><span>Idea Rise</span><div class="cal-track"><a class="bar" href="#role-4" style="--s:0; --e:17">Software engineer</a><a class="bar" href="#role-3" style="--s:17; --e:30">Senior engineer</a><a class="bar accent" href="#role-1" style="--s:64">Lead engineer</a></div></div>
+                    <div class="cal-row"><span>Independent</span><div class="cal-track"><a class="bar mid" href="#role-2" style="--s:31">Independent full-stack developer</a></div></div>
+                    <div class="cal-row"><span>Projects</span><div class="cal-track"><a class="bar light" href="#rockhr" style="--s:1; --e:5"><span class="out">RockHR</span></a><a class="bar light" href="#delyfresh-vetcare" style="--s:46">DelyFresh VetCare</a></div></div>
+                    <div class="cal-row"><span></span><div class="cal-track"><a class="bar light" href="#vibemates" style="--s:47; --e:50"><span class="out">VibeMates</span></a><a class="bar light" href="#property-management-platform" style="--s:64">DeluxeHomes</a></div></div>
+                </div>
+            </div>
+            <ol class="roles">
+                <li id="role-1"><p class="meta">May 2026 – present</p><div><h3>Lead software engineer</h3><p class="meta"><a href="https://www.idearise.co/">Idea Rise Technologies</a></p></div><p>Lead the design, development, testing and deployment of the property management platform for DeluxeHomes, a holiday-home operator in Dubai. Report directly to the founder and join client meetings on requirements and technical decisions.</p></li>
+                <li id="role-2"><p class="meta">Aug 2023 – present</p><div><h3>Independent full-stack developer</h3><p class="meta">Contract, Bangalore</p></div><p>Deliver contract web and mobile applications for startups and small businesses, working directly with founders, designers and engineers.</p></li>
+                <li id="role-3"><p class="meta">Jun 2022 – Jun 2023</p><div><h3>Senior software engineer</h3><p class="meta"><a href="https://www.idearise.co/">Idea Rise Technologies</a></p></div><p>Led an internal CRM for <a href="https://www.linkedin.com/company/pipelinesignalsofficial/">Pipeline Signals</a>, a client in Toronto, Canada, end to end: database design, Django back end, front end and integrations. Advised founders and executives on product strategy, built CRM and automation tools in Django and Node.js, and managed deployments on DigitalOcean and Heroku.</p></li>
+                <li id="role-4"><p class="meta">Jan 2021 – May 2022</p><div><h3>Software engineer</h3><p class="meta"><a href="https://www.idearise.co/">Idea Rise Technologies</a></p></div><p>Developed and optimized recruitment and sales CRM platforms, and managed their deployments on DigitalOcean and PythonAnywhere.</p></li>
+            </ol>
+        </section>
+
+        <section id="stack" aria-labelledby="stack-title">
+            <h2 id="stack-title">Technical skills</h2>
+            <dl class="stack">
+                <div><dt>Back end</dt><dd>Python, Django, Django REST Framework, Celery, Django Channels, Node.js, Express</dd></div>
+                <div><dt>Front end</dt><dd>TypeScript, JavaScript, React, Next.js, Redux, HTML, CSS, Bootstrap, jQuery</dd></div>
+                <div><dt>Mobile</dt><dd>React Native, Kotlin</dd></div>
+                <div><dt>Data and search</dt><dd>PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch</dd></div>
+                <div><dt>Infrastructure and delivery</dt><dd>DigitalOcean, AWS, Linux, Nginx, Gunicorn, Heroku, Cloudflare Workers, GitHub Actions</dd></div>
+                <div><dt>Integrations</dt><dd>Payment gateways, webhooks, WhatsApp Business API, Zapier, Firebase, Stripe, WebRTC</dd></div>
+            </dl>
+        </section>
+    </main>
+
+    <footer class="contact wrap" id="contact" aria-labelledby="contact-title">
+        <div>
+            <h2 id="contact-title">Contact</h2>
+            <p class="meta">Client source code is confidential. I'm happy to walk through the architecture of any project here.</p>
+            <p class="email"><a href="mailto:afrozjmi102@gmail.com">afrozjmi102@gmail.com</a> <button class="button" id="copy-email" type="button" hidden>Copy email</button></p>
+        </div>
+        <p class="inline-links"><a href="https://www.linkedin.com/in/mohd-afroz-11a612126/">LinkedIn</a> <a href="https://github.com/afroz102">GitHub</a> <a href="https://www.hackerrank.com/afrozjmi102">HackerRank</a></p>
     </footer>
 </body>
 </html>
